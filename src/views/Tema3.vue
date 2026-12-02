@@ -144,7 +144,7 @@
 
     separador 
     #t_3_3.titulo-segundo.mb-4(data-aos="zoom-in-left")
-      h2 3.3 Diseño de actividades turísticas comunitarias
+      h2 3.3  Diseño de actividades
 
 
     .row.justify-content-start.mb-4(data-aos="zoom-in-left")
@@ -304,16 +304,27 @@
 
     p El fortalecimiento de la comercialización también implica el desarrollo de capacidades de gestión administrativa, comunicación y uso de herramientas digitales. Las alianzas con instituciones públicas, organizaciones sociales y operadores turísticos facilitan el acceso a mercados y la promoción de la oferta comunitaria.
 
-    .cajon.color-secundario.p-4(data-aos="zoom-in-left")
+    .cajon.color-acento-contenido.p-4(data-aos="zoom-in-left")
         .row.justify-content-center.align-items-center.mb-0
-          .col-lg-5.mb-4
+          .col-lg-6.mb-4
             .h5 Para recordar
             p Una comercialización sostenible del turismo comunitario requiere:
-            p.mb-0 • Definir claramente el mercado objetivo.
-            p.mb-0 • Presentar información accesible y transparente al visitante.
-            p.mb-0 • Fijar precios que reconozcan el valor cultural y el trabajo comunitario.
-            p.mb-0 • Distribuir los ingresos de manera equitativa.
-            p.mb-0 • Planificar la demanda para proteger la capacidad del territorio.
+            ul.lista-ul--color
+              li.d-flex
+                i.fas
+                  p.mb-0 • Definir claramente el mercado objetivo.
+              li.d-flex
+                i.fas
+                  p.mb-0 • Presentar información accesible y transparente al visitante.
+              li.d-flex
+                i.fas  
+                  p.mb-0 • Fijar precios que reconozcan el valor cultural y el trabajo comunitario.
+              li.d-flex
+                i.fas  
+                  p.mb-0 • Distribuir los ingresos de manera equitativa.
+              li.d-flex
+                i.fas 
+                  p.mb-0 • Planificar la demanda para proteger la capacidad del territorio.
           .col-lg-6.col-md-9
             img(src="@/assets/curso/Tema3/img07.png")
 

@@ -136,10 +136,19 @@
     AcordionA(tipo="a" clase-tarjeta="tarjeta tarjeta--azul")
       .row.justify-content-center(titulo="Capacidades organizativas")
         .col-lg-6.mb-4.mb-md-0
-          p • Planificación y gestión administrativa de los procesos turísticos.
-          p • Toma de decisiones participativa y trabajo en equipo.
-          p • Distribución de responsabilidades con transparencia y gobernanza.
-          p • La formación en gestión comunitaria y empresarial permite a las comunidades asumir un rol protagónico en la toma de decisiones (BID, 2023).
+          ul.lista-ul
+            li.d-flex  
+              i.fas •
+              p.mb-0  Planificación y gestión administrativa de los procesos turísticos.
+            li.d-flex  
+              i.fas •
+              p.mb-0  Toma de decisiones participativa y trabajo en equipo.
+            li.d-flex  
+              i.fas •
+              p.mb-0 Distribución de responsabilidades con transparencia y gobernanza.
+            li.d-flex 
+              i.fas • 
+              p.mb-0 La formación en gestión comunitaria y empresarial permite a las comunidades asumir un rol protagónico en la toma de decisiones (BID, 2023).
 
         .col-lg-5.col-10.col-md-8
           figure
@@ -190,39 +199,41 @@
         p La calidad en el turismo comunitario no se limita a la infraestructura o a la prestación del servicio. Incluye aspectos como la autenticidad cultural, la sostenibilidad ambiental, la participación comunitaria y la accesibilidad. La ONU Turismo (2021) señala que la calidad turística debe integrar principios de sostenibilidad, inclusión y responsabilidad social.
 
     p Entre los principales estándares de calidad se destacan:
+    
+    .row.justify-content-center.align-items-center.mb-0
+      .col-lg-12
+        .titulo-sexto.color-acento-contenido(data-aos='fade-right')
+          h5 Tabla 2.
+          span Estándares de calidad en turismo comunitario
+    
+    .row.justify-content-center.align-items-stretch.mb-5(data-aos="zoom-in-left")
+      .col-lg-8.d-flex
+        .tabla-a.color-acento-contenido.w-100
+          table.h-100
+            thead
+              tr
+                th.bg2.w-30 Estándar
+                th.bg2.text-izq Descripción
+            tbody
+              tr
+                td.text-izq Seguridad para visitantes y comunidad
+                td.text-izq Los destinos turísticos comunitarios deben contar con condiciones y protocolos que garanticen la seguridad física y emocional de visitantes y anfitriones.
+              tr
+                td.text-izq Protección del patrimonio natural y cultural
+                td.text-izq Las actividades turísticas deben desarrollarse con pleno respeto por el patrimonio natural y cultural del territorio, evitando impactos negativos irreversibles.
+              tr
+                td.text-izq Participación comunitaria en la gestión
+                td.text-izq La comunidad debe intervenir activamente en la planificación, ejecución y evaluación de las actividades turísticas, garantizando la gobernanza local.
+              tr
+                td.text-izq Transparencia en la distribución de beneficios
+                td.text-izq Los ingresos generados por el turismo deben distribuirse de manera equitativa entre los miembros de la comunidad, con criterios claros y verificables.
+              tr
+                td.text-izq Mejora continua en los servicios
+                td.text-izq Las iniciativas turísticas comunitarias deben implementar mecanismos de evaluación y retroalimentación que permitan mejorar continuamente la calidad de la oferta.
 
-    .row.justify-content-center.align-items-center.mb-5(data-aos="zoom-in-left")
-      .col-lg-8
-        .row.justify-content-center.align-items-center.mb-5
-          .col-lg-12
-            .titulo-sexto.color-acento-contenido(data-aos='fade-right')
-              h5 Tabla 2.
-              span Estándares de calidad en turismo comunitario
-            .tabla-a.color-acento-contenido
-              table
-                thead
-                  tr
-                    th.bg2.w-30 Estándar
-                    th.bg2.text-izq Descripción
-                tbody
-                  tr
-                    td.text-izq Seguridad para visitantes y comunidad
-                    td.text-izq Los destinos turísticos comunitarios deben contar con condiciones y protocolos que garanticen la seguridad física y emocional de visitantes y anfitriones.
-                  tr
-                    td.text-izq Protección del patrimonio natural y cultural
-                    td.text-izq Las actividades turísticas deben desarrollarse con pleno respeto por el patrimonio natural y cultural del territorio, evitando impactos negativos irreversibles.
-                  tr
-                    td.text-izq Participación comunitaria en la gestión
-                    td.text-izq La comunidad debe intervenir activamente en la planificación, ejecución y evaluación de las actividades turísticas, garantizando la gobernanza local.
-                  tr
-                    td.text-izq Transparencia en la distribución de beneficios
-                    td.text-izq Los ingresos generados por el turismo deben distribuirse de manera equitativa entre los miembros de la comunidad, con criterios claros y verificables.
-                  tr
-                    td.text-izq Mejora continua en los servicios
-                    td.text-izq Las iniciativas turísticas comunitarias deben implementar mecanismos de evaluación y retroalimentación que permitan mejorar continuamente la calidad de la oferta.
-      .col-lg-4.col-8.col-md-6
-        img(src='@/assets/curso/Tema4/img06.png', alt='Texto que describa la imagen')
-
+      .col-lg-4.col-8.col-md-6.d-flex
+        figure.w-100.h-100
+          img(src='@/assets/curso/Tema4/img06.png', alt='').w-100.h-100.objet-fit-cover
     p La implementación de estándares de calidad fortalece la confianza de las personas visitantes, mejora la reputación del destino y contribuye a la sostenibilidad de los proyectos turísticos comunitarios.
 
 

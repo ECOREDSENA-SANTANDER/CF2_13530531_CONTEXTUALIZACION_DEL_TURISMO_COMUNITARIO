@@ -24,7 +24,8 @@
   100%
     transform: translateY(0px)
   
-
+.boton:active *, .boton--sm:active *, .boton:focus *, .boton--sm:focus *, .boton:hover *, .boton--sm:hover * 
+  color: #12263F !important
 .banner-principal .tarjeta
   background-position: left 50% !important
 .banner-principal__row .banner-principal__img
@@ -130,12 +131,7 @@ figcaption
 .linea-tiempo-c__header__btn, .linea-tiempo-c__header__btn--left, .linea-tiempo-c__header__btn--right, .pasos-b__header__btn--left, .pasos-b__header__btn--right 
   border: 2px solid #cccccc
   background-color: #69300a
-.fa-angle-right 
-  --fa: "\f105"
-  color: white
-.fa-angle-left 
-  --fa: "\f104"
-  color: white
+
 .fa-check
   --fa: "\f00c"
   color: #785DC8 !important
@@ -179,7 +175,8 @@ figcaption
 
 .text-izq
   text-align: left !important
-
+.cajon.color-acento-contenido 
+    background-color: #F4B400
 .fa-folder, .fa-folder-blank 
   --fa: "\f07b"
   color: #F4B400
@@ -194,3 +191,19 @@ figcaption
   background-color: #43A047
   p,
     color: #12263F !important
+
+.img-infografica.color-acento-botones .img-infografica__item__dot:before, .img-infografica.color-acento-botones .img-infografica__item__dot:after, .img-infografica.color-acento-botones .img-infografica-b__item__dot:before, .img-infografica.color-acento-botones .img-infografica-b__item__dot:after, .img-infografica-b.color-acento-botones .img-infografica__item__dot:before, .img-infografica-b.color-acento-botones .img-infografica__item__dot:after, .img-infografica-b.color-acento-botones .img-infografica-b__item__dot:before, .img-infografica-b.color-acento-botones .img-infografica-b__item__dot:after
+
+.img-infografica__item__numero 
+    display: flex !important
+    align-items: center !important
+    justify-content: center !important
+    width: 100%
+    height: 100%
+    line-height: 1 !important
+    padding: 0 !important
+    margin: 0 !important
+    text-align: center !important
+.objet-fit-cover 
+  object-fit: cover
+  object-position: center

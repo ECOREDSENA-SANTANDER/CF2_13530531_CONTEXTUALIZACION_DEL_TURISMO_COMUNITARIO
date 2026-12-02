@@ -6,7 +6,7 @@
     
 
     .row.justify-content-center
-      .col-lg-10.mb-5.bgs.p-4.brad
+      .col-lg-11.mb-5.bgs.p-4.brad
         figure
           img(src="@/assets/curso/sintesis.svg", alt="Mapa conceptual titulado “Planificación estratégica del turismo comunitario”. El tema central se ubica en la parte superior y se conecta con cuatro ejes principales: Comunidad, Perfil del turista comunitario, Actividades turísticas y Alianzas y calidad. El eje Comunidad incluye identidad y cultura, organización y participación. El eje Perfil del turista comunitario comprende motivaciones, características, mercado y procedencia. El eje Actividades turísticas integra actividades culturales, de naturaleza, productivas y su diseño y planificación. El eje Alianzas y calidad aborda gobernanza, capacidades y estándares. El esquema presenta de manera jerárquica los elementos que orientan la formulación y validación de líneas estratégicas en el turismo comunitario.")
       .col-auto

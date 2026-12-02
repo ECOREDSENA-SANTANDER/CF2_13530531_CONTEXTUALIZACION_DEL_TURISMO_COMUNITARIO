@@ -44,7 +44,7 @@
                   figure
                     img(src='@/assets/curso/Tema1/1.svg', alt='Texto que describa la imagen')          
               h3.text-center Identidad
-              p.text-center Intereses, costumbres y preferencias compartidas que fortalecen el sentido de pertenencia de sus integrantes.
+              p.text-izq Intereses, costumbres y preferencias compartidas que fortalecen el sentido de pertenencia de sus integrantes.
 
             .col-md.tarjeta.bg9.p-5
               .row.justify-content-center.mb-4
@@ -52,7 +52,7 @@
                   figure
                     img(src='@/assets/curso/Tema1/2.svg', alt='Texto que describa la imagen')          
               h3.text-center Objetivo común
-              p.text-center Metas y propósitos colectivos orientados al bienestar general y la distribución equitativa de beneficios.
+              p.text-izq Metas y propósitos colectivos orientados al bienestar general y la distribución equitativa de beneficios.
 
             .col-md.tarjeta.bg10.p-5
               .row.justify-content-center.mb-4
@@ -60,7 +60,7 @@
                   figure
                     img(src='@/assets/curso/Tema1/3.svg', alt='Texto que describa la imagen')          
               h3.text-center Compromiso
-              p.text-center Participación y corresponsabilidad de los integrantes para avanzar hacia el logro de objetivos comunes. 
+              p.text-izq Participación y corresponsabilidad de los integrantes para avanzar hacia el logro de objetivos comunes. 
 
       .row.justify-content-center.align-items-center.mb-4(data-aos="zoom-in-left")
         .col-lg-12
@@ -71,7 +71,7 @@
                   figure
                     img(src='@/assets/curso/Tema1/4.svg', alt='Texto que describa la imagen')          
               h3.text-center.text-white Cultura
-              p.text-center.text-white Valores, costumbres y prácticas compartidas que distinguen a cada comunidad y orientan su desarrollo social.
+              p.text-izq.text-white Valores, costumbres y prácticas compartidas que distinguen a cada comunidad y orientan su desarrollo social.
 
             .col-md.tarjeta.bg6.p-5
               .row.justify-content-center.mb-4
@@ -79,7 +79,7 @@
                   figure
                     img(src='@/assets/curso/Tema1/5.svg', alt='Texto que describa la imagen')          
               h3.text-center.text-white Interacción  
-              p.text-center.text-white Relaciones permanentes entre integrantes y con otras comunidades que posibilitan la construcción conjunta de iniciativas.
+              p.text-izq.text-white Relaciones permanentes entre integrantes y con otras comunidades que posibilitan la construcción conjunta de iniciativas.
 
             .col-md.tarjeta.bg7.p-5
               .row.justify-content-center.mb-4
@@ -87,7 +87,7 @@
                   figure
                     img(src='@/assets/curso/Tema1/6.svg', alt='Texto que describa la imagen')          
               h3.text-center Dinámica
-              p.text-center Las comunidades evolucionan, se adaptan y redefinen su organización conforme a los cambios sociales, culturales y territoriales.
+              p.text-izq Las comunidades evolucionan, se adaptan y redefinen su organización conforme a los cambios sociales, culturales y territoriales.
 
 
       separador 
